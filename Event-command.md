@@ -1,6 +1,6 @@
 # Event run
 
-Runs the selected event as the thing that executes the command. You can run entity events as blocks, but be aware that it might rely on it being one.
+Runs the selected event by name as the thing that executes the command. You can run entity events as blocks, but be aware that it might rely on it being one.
 
 # Event enable/disable
 
@@ -12,5 +12,5 @@ It will create a new event that you can hook into. This command is used internal
 
 `event create <namespace of target>:<name of target> <event name> <target-type>`
 The event's name will be:
-<namespace>:<target-type>/<name>/<event-name>
+`<namespace>:<target-type>/<name>/<event-name>`
 
