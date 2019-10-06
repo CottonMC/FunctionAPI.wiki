@@ -31,3 +31,15 @@
 Function tags are the name of the event, but the path is prefixed with
 `function_api`. For example:
 `namespace:function_api/entity/name/on_attacking`
+
+
+Examples can be found in the examples folder.
+## Entity Events
+
+Entity events only work for vanilla entities by default. The name is the
+name that you would use for a type selector (`@s[type=name]`).
+
+### Internal Events 
+DO NOT hook into tags that use the name "internal", unless you are fully
+aware of what are you doing. Those only exist for the purposes of this
+mod.
