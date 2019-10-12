@@ -40,6 +40,8 @@ Examples can be found in the examples folder.
 Entity events only work for vanilla entities by default. The name is the
 name that you would use for a type selector (`@s[type=name]`).
 
+To create one that is missing, hook into the generic version of that event (where the name is `entity`), and use an execute with the proper `@s` selector. You can specify events with arbitrary specifications.
+
 ### Internal Events 
 DO NOT hook into tags that use the name "internal", unless you are fully
 aware of what are you doing. Those only exist for the purposes of this
