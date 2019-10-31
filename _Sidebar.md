@@ -1,7 +1,7 @@
 * [**Home**](https://github.com/CottonMC/FunctionAPI/wiki)
 * **Commands**
     * [Event command](https://github.com/CottonMC/FunctionAPI/wiki/Event-command)
-    * Inventory Command
+    * [Inventory Command](https://github.com/CottonMC/FunctionAPI/wiki/Inventory-Command)
 * **Events**
     * [Event reference](https://github.com/CottonMC/FunctionAPI/wiki/Event-reference)
     * [Registration callbacks](https://github.com/CottonMC/FunctionAPI/wiki/Registration-callbacks)
