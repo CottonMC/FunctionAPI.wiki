@@ -5,6 +5,7 @@
 * **Events**
     * [Event reference](https://github.com/CottonMC/FunctionAPI/wiki/Event-reference)
     * [Registration callbacks](https://github.com/CottonMC/FunctionAPI/wiki/Registration-callbacks)
+    * ["Before" events](https://github.com/CottonMC/FunctionAPI/wiki/%22Before%22-events)
 * **Development**
     * [Event runners](https://github.com/CottonMC/FunctionAPI/wiki/Custom-event-runners)
     * [Service runner](https://github.com/CottonMC/FunctionAPI/wiki/Service-runner)
