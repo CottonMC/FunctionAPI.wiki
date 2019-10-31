@@ -14,6 +14,9 @@ It will create a new event that you can hook into. This command is used internal
 The event's name will be:
 `<namespace>:<target-type>/<name>/<event-name>`
 
+# Event cancelation
+
+The `event cancel` command will try to cancel the current event, if possible. Currently only "before" events can be canceled! it will do nothing when used outside of one.
 
 # Known Issues
 You can't search for ids the same way you search for block ids. (If it's not clear, try it)
