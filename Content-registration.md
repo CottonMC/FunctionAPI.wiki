@@ -58,7 +58,7 @@ registers:
 * test:mat1_ore
 * test:mat1_ore
 
-Adding one more entry to `include/blocks.mccontent` will cause it to register all of the required variants (in this case both `ore` and `ore_gravel`).
+If another entry is added to include/blocks.mccontent, the ore and gravel_ore files will cause the mod to register those variants with no more effort on your part.
 
 # Built-in helpers
 
