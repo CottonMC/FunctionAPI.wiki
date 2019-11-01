@@ -1,0 +1,78 @@
+New content (items, blocks) can be registered into the game with a separate function system.
+You have to put `*.mccontent` files under `<minecraft home>/functioanpi/<your namespace>/content`. They are handled like function files, but only the ones in the root folder will run on init.
+
+# Commands
+
+## Print
+
+Prints a message to the game's console.
+`print <string>`
+
+## Include
+
+It allows you to import an another script by its identifier.
+It is recommended that you have all of your included scripts in a subfolder, so they would not run!
+eg:
+`include function_api:include/included`
+
+## Register
+
+The `register` command adds a new identifier to the context. 
+
+`register block namespace:path`
+`register item namespace:path`
+
+You can also add a postfix to the name:
+`register postfix <string>`
+
+It is useful when you want to register multiple variants of the same block, you can register the main names in one file, and have a single file that converts all of them to stairs, slabs etc.
+
+## Block settings
+
+It allows you to set the properties of the registered blocks.
+
+`blocksettings mininglevel <integer>`
+`blocksettings disableitem` removes the item form of the blocks
+`blocksettings invisible` makes the block invisible
+`blocksettings ethereal` disables collision
+`blocksettings air` the block will be treated like air
+`blocksettings nomobspawning` disables mob spawning on the block.
+`blocksettings rendermode translucent|cutout|cutoutmipped`
+`blocksettings tool pickaxe|axe|shovel|hoe|sword` Sets the tool to mine the blocks
+
+### Material
+
+`blocksettings material <material>`
+
+* air
+* anvil
+* bamboo
+* bamboo_sapling
+* barrier
+* bubble_column
+* cactus
+* cake
+* carpet
+* clay
+* cobweb
+* earth
+* egg
+* fire
+* glass
+* ice
+* lava
+* leaves
+* air
+* air
+* air
+* air
+* air
+* air
+* air
+* air
+* air
+* air
+* air
+* air
+* air
+* air
