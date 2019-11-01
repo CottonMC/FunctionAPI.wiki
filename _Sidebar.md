@@ -7,8 +7,8 @@
     * [Registration callbacks](https://github.com/CottonMC/FunctionAPI/wiki/Registration-callbacks)
     * ["Before" events](https://github.com/CottonMC/FunctionAPI/wiki/%22Before%22-events)
 * [**Content registration**(1.4.0+)](https://github.com/CottonMC/FunctionAPI/wiki/Content-registration)
-    * [Block registration](https://github.com/CottonMC/FunctionAPI/wiki/Block-registration)
-    * [Item registration](https://github.com/CottonMC/FunctionAPI/wiki/Item-registration)
+    * [Block Settings](https://github.com/CottonMC/FunctionAPI/wiki/Block-Settings)
+    * [Item Settings](https://github.com/CottonMC/FunctionAPI/wiki/Item-Settings)
 * **Development**
     * [Event runners](https://github.com/CottonMC/FunctionAPI/wiki/Custom-event-runners)
     * [Service runner](https://github.com/CottonMC/FunctionAPI/wiki/Service-runner)
