@@ -1,5 +1,5 @@
 New content (items, blocks) can be registered into the game with a separate function system.
-You have to put `*.mccontent` files under `<minecraft home>/functionapi/<your namespace>/content`. They are handled like function files, but only the ones in the root folder will run on init.
+You have to put `*.mccontent` files under `<minecraft home>/functionapi/<your namespace>/content`.Only the ones in the root folder will run on init, anything in subfolders can be included, but will not run on their own.
 
 # Commands
 
