@@ -29,7 +29,7 @@ It is useful when you want to register multiple variants of the same block, you 
 
 ## Block settings
 
-It allows you to set the properties of the registered blocks.
+It allows you to set the properties of the registered blocks. It will affect all of the blocks you registered!
 
 `blocksettings mininglevel <integer>`
 `blocksettings disableitem` removes the item form of the blocks
