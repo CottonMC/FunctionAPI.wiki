@@ -30,7 +30,8 @@ You can also add a postfix to the name:
 
 It is useful when you want to register multiple variants of the same block, you can register the main names in one file, and have a single file that converts all of them to stairs, slabs etc.
 
-example:
+### example
+
 include/blocks.mccontent
 ```
 register block test:mat1
