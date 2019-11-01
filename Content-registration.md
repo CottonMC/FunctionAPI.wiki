@@ -10,7 +10,7 @@ Prints a message to the game's console.
 
 ## Include
 
-It allows you to import an another script by its identifier.
+It allows you to import another script by its identifier.
 It is recommended that you have all of your included scripts in a subfolder, so they would not run!
 eg:
 `include function_api:include/included`
@@ -62,17 +62,53 @@ It allows you to set the properties of the registered blocks.
 * ice
 * lava
 * leaves
-* air
-* air
-* air
-* air
-* air
-* air
-* air
-* air
-* air
-* air
-* air
-* air
-* air
-* air
+* metal
+* organic
+* packed_ice
+* piston
+* plant
+* portal
+* pumpkin
+* redstone_lamp
+* replaceable_plant
+* sand
+* seagrass
+* shulker_box
+* snow
+* snow_block
+* sponge
+* stone
+* structure_void
+* underwater_plant
+* water
+* wood
+* wool
+
+### Sound
+
+Sets the sounds of the block (break, step etc)
+
+`blocksettings sound <soundgroup>`
+
+* anvil
+* bamboo
+* bamboo_sapling
+* coral
+* crop
+* glass
+* grass
+* gravel
+* ladder
+* lantern
+* metal
+* nether_wart
+* sand
+* scaffolding
+* slime
+* snow
+* stone
+* sweet_berry_bush
+* wet_grass
+* wood
+* wool
+
