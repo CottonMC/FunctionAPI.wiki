@@ -26,3 +26,11 @@ You can also add a postfix to the name:
 `register postfix <string>`
 
 It is useful when you want to register multiple variants of the same block, you can register the main names in one file, and have a single file that converts all of them to stairs, slabs etc.
+
+# Built-in helpers
+
+The following scripts can be included for specific settings:
+* function_api:api/make_sand -> Will set up the block to behave like sand, falling not included atm.
+* function_api:api/make_gravel -> Will set up the block to behave like gravel, falling not included atm.
+* function_api:api/make_glass -> Will set up the block to behave like glass, translucency, and sounds.
+
