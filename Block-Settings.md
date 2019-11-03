@@ -18,6 +18,19 @@ The `blocksettings` allows you to set the properties of the registered blocks. I
 
 `blocksettings tool pickaxe|axe|shovel|hoe|sword` Sets the tool to mine the blocks with.
 
+### Blockstate
+You can also add blockstate properties to your blocks.
+
+`blocksettings state boolean <name>` adds a boolean (true/false) property
+
+`blocksettings state range <name> <min> <max>` adds a number range property, from min to max (eg 0-15)
+
+`blocksettings state <name> <value>` adds a named property, with a string(text) value. calling it again with the same name will add a new value to it.
+
+### Built-in types
+
+`blocksettings type stairs|fence|slab|normal` will make the blocks behave like built-in vanilla blocks.(hitbox, placement etc)
+
 ### Material
 
 `blocksettings material <material>`
