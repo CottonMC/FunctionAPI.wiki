@@ -6,10 +6,3 @@
     * [Event reference](https://github.com/CottonMC/FunctionAPI/blob/master/docs/eventReference.md)
     * [Registration callbacks](https://github.com/CottonMC/FunctionAPI/wiki/Registration-callbacks)
     * ["Before" events](https://github.com/CottonMC/FunctionAPI/wiki/%22Before%22-events)
-* [**Content registration**(1.4.0+)](https://github.com/CottonMC/FunctionAPI/wiki/Content-registration)
-    * [Block Settings](https://github.com/CottonMC/FunctionAPI/wiki/Block-Settings)
-    * [Item Settings](https://github.com/CottonMC/FunctionAPI/wiki/Item-Settings)
-* **Development**
-    * [Event runners](https://github.com/CottonMC/FunctionAPI/wiki/Custom-event-runners)
-    * [Service runner](https://github.com/CottonMC/FunctionAPI/wiki/Service-runner)
-    * [Function runner](https://github.com/CottonMC/FunctionAPI/wiki/Function-runner)
