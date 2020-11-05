@@ -1,4 +1,7 @@
 Documentation of the function api.
 
-Any page that's not explicitly listed in the sidebar, is either up for change or does not work. 
-(including content registration, which is being moved out, do not ask why it's not working)
+Functions can be tagged by the name of the event to be fired when something happens. It gives more control and greater performance then checking in the `minecraft:tick` tag.
+
+They are always under the `function_api` folder.
+For example:
+`minecraft:function_api/entity/player/on_attacking`
